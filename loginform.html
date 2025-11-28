@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>login form</title>
+
+    <style>
+
+ .container {
+           width: 500px;
+           height: 600px;
+           background-color: cornflowerblue;
+           justify-content: center;
+           align-items: center;
+           margin: auto;
+           padding: 30px;
+             }
+
+    .container h1 {
+        margin-left: 50px;
+    } 
+    .container p {
+        margin-left: 50px;
+        font-size: 25px;
+    }
+    
+   #first {
+        width: 180px;
+        height: 40px;
+        border-radius: 5px;
+        margin: 5px 10px 5px 0px;
+    }
+
+        #surname {
+        width: 180px;
+        height: 40px;
+        border-radius: 5px;
+        margin-left: 18px;
+    }
+        
+       #email {
+        width: 180px;
+        height: 40px;
+        border-radius: 5px;
+         margin: 5px 10px 5px 0px;
+    }
+
+
+         #pass {
+        width: 180px;
+        height: 40px;
+        border-radius: 5px;
+        margin-left: 18px;
+    }
+
+   #para {
+        margin-left: 18px;
+        font-size: 15px;
+        font-style:oblique;
+    }
+
+    #date {
+        margin-left: 18px;
+        height: 30px;
+        width: 110px;
+    }
+
+     #why {
+        color: blue;
+        font-size: 15px;
+        display: block;
+        margin-bottom: 5px;
+        margin-top: 10px;
+     }
+
+     #label {
+        font-size: 20px;
+        margin-top: 20px;
+        margin-right: 10px;
+     }
+
+     #male {
+        margin-top: 8px;
+        margin-bottom: 8px;
+     }
+
+     #female {
+        margin-top: 8px;
+        margin-bottom: 8px;
+     }
+
+
+     #term {
+        font-size: 14px;
+        margin-left: 16px;
+        margin-top: 12px;
+     }
+
+     #btn {
+        display: block;
+        margin: 25px;
+     }
+
+
+
+
+
+
+
+    </style>
+
+
+
+
+</head>
+<body>
+
+    <div class="container">
+
+    <h1>Create a new account</h1>
+    <p>It's Free and always will be</p>
+
+    <form action="">
+
+        <input type="text" placeholder="first name" name="first name" id="first" required>
+        <input type="text" placeholder="surname" id="surname" required>
+        <input type="email" placeholder="enter your email" id="email" required>
+        <input type="password" placeholder="password" id="pass"  required>
+               </form>
+
+         <p id="para">Birthday</p>
+         <input type="date" id="date"> <br> <br>
+         
+         <p id="why"> why do i need provide my date of birth? </p>
+         <!--move this text to its own line-->
+         <input type="radio" name="gender" value="male" id="male">
+         <label for="male">male</label> <br>
+         <input type="radio" name="gender" value="female" id="female"> 
+         <label for="female">female</label> <br>
+
+         <p id="term"> A form is used on a website to collect user informaion like name,email ,address,etc 
+            it is commonly used for login pages,sign-up form,feedback section,and online order.Form help websites to collect important
+            informaion from user data. </p>
+              
+            <button type="submit" id="btn">sign up</button>
+
+                </div>
+
+
+
+    
+    
+    
+   
+
+
+
+
+
+
+    
+
+
+
+
+
+</body>
+</html>
